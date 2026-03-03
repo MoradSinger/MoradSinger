@@ -1,32 +1,32 @@
-# Hello, I'm Morad Sayed! 👋
+# Hi there, I'm Morad! 👋
 
-🔧 Aspiring Automotive Mechatronics Engineer | Undergraduate at Helwan University 🎓
+### About Me
 
-Hey there! I'm **Morad Sayed**, an automotive mechatronics engineer currently pursuing my undergraduate degree at Helwan University. I have a strong passion for exploring new horizons in vehicle design and optimization, and I am enthusiastic about making a meaningful impact on the future of mobility.
+I'm an **Automotive Mechatronics Engineer** with a deep fascination for how machines perceive and navigate the world around them. Currently, I'm working on ADAS systems and autonomous driving technologies, where I get to tackle exciting challenges in perception algorithms and control system optimization.
 
-## Featured Project: Cosmic Sonifier 🚀
+**What drives me?** The opportunity to shape the future of mobility. I believe autonomous vehicles aren't just about technology; they're about creating safer roads, giving people back their time, and making transportation accessible to everyone. Every day, I'm learning, experimenting, and pushing boundaries to turn that vision into reality.
 
-A solo participant in the NASA Space Apps challenge, I crafted the **Cosmic Sonifier** to convert 3D space data into immersive soundscapes, earning the People's Choice Award. My project, designed for inclusivity and education, makes space exploration accessible to all, particularly those with visual impairments. It marks a significant step towards democratizing space exploration and fostering a deeper connection with the cosmos.
-
-![1697459586756](./assets/banners/PC_Award.jpeg)*Obtaining the People’s Choice Award for NASA Space Apps Cairo 2023*
-
-## 🛠️ Languages and Tools 🧰
-
-[<img src="./assets/icons/python.svg" width="" height="70">
-](https://www.python.org/)&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="./assets/icons/ros.svg" width="" height="70">
-](https://www.ros.org/)&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="./assets/icons/fastapi.svg" width="" height="70">
-](https://fastapi.tiangolo.com/)&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="./assets/icons/ctk.ico" width="" height="70">
-](https://customtkinter.tomschimansky.com/)&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="./assets/icons/vscode.svg" width="" height="70">
-](https://code.visualstudio.com/)&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="./assets/icons/git.svg" width="" height="70">
-](https://git-scm.com/)
-
-## Connect with Me
-
-Let's connect and collaborate! You can find me on [![Linkedin](https://i.stack.imgur.com/gVE0j.png)](https://www.linkedin.com/in/moradsinger).
+<!-- 
+## 🚗 Featured Project: Aftermarket Adaptive Cruise Control System
+[Project description coming soon] -->
 
 
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[<img src="./assets/icons/python.svg" alt="Python" height="70">](https://www.python.org/)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/c++.svg" alt="C++" height="70">](https://isocpp.org/)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/ros.svg" alt="ROS" height="70">](https://www.ros.org/)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/OpenCV.svg" alt="OpenCV" height="70">](https://opencv.org/)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/ultralytics_YOLO.svg" alt="Ultralytics YOLO" height="70">](https://www.ultralytics.com/yolo)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/git.svg" alt="Git" height="70">](https://git-scm.com/)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/docker.svg" alt="Docker" height="70">](https://www.docker.com/)
+
+</div>
+
+
+
+## 🤝 Let's Connect
+
+I'm always open to discussing autonomous driving, ADAS technologies, or potential collaborations. Feel free to reach out! [![LinkedIn](https://i.stack.imgur.com/gVE0j.png)](https://www.linkedin.com/in/moradsinger)
