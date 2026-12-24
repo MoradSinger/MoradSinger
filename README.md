@@ -1,22 +1,22 @@
 # Hi there, I'm Morad! 👋
 
-### About Me
+**Automotive Mechatronics Engineer** | Embedded Software · AUTOSAR · ADAS
 
-I'm an **Automotive Mechatronics Engineer** with a deep fascination for how machines perceive and navigate the world around them. Currently, I'm working on ADAS systems and autonomous driving technologies, where I get to tackle exciting challenges in perception algorithms and control system optimization.
+## 👨‍💻 About Me
 
-**What drives me?** The opportunity to shape the future of mobility. I believe autonomous vehicles aren't just about technology; they're about creating safer roads, giving people back their time, and making transportation accessible to everyone. Every day, I'm learning, experimenting, and pushing boundaries to turn that vision into reality.
+I'm interested in the embedded software that makes vehicles work, from register-level drivers to AUTOSAR architecture.
 
-<!-- 
-## 🚗 Featured Project: Aftermarket Adaptive Cruise Control System
-[Project description coming soon] -->
+My background is in ADAS and autonomous driving, and working close to the hardware drew me toward low-level software. I've since completed Siemens Academy's 120-hour program in automotive embedded software, and I'm now building my C skills with a focus on device drivers, vehicle networks and AUTOSAR.
 
+> What drives me is making vehicles safer through software that behaves reliably on real hardware.
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
+[<img src="./assets/icons/c_lang.svg" alt="C" height="70">](https://www.c-language.org)&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="./assets/icons/tresos.svg" alt="Tresos" height="70">](https://www.elektrobit.com/products/ecu/eb-tresos/)&nbsp;&nbsp;&nbsp;&nbsp;
 [<img src="./assets/icons/python.svg" alt="Python" height="70">](https://www.python.org/)&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="./assets/icons/c++.svg" alt="C++" height="70">](https://isocpp.org/)&nbsp;&nbsp;&nbsp;&nbsp;
 [<img src="./assets/icons/ros.svg" alt="ROS" height="70">](https://www.ros.org/)&nbsp;&nbsp;&nbsp;&nbsp;
 [<img src="./assets/icons/OpenCV.svg" alt="OpenCV" height="70">](https://opencv.org/)&nbsp;&nbsp;&nbsp;&nbsp;
 [<img src="./assets/icons/ultralytics_YOLO.svg" alt="Ultralytics YOLO" height="70">](https://www.ultralytics.com/yolo)&nbsp;&nbsp;&nbsp;&nbsp;
@@ -25,8 +25,6 @@ I'm an **Automotive Mechatronics Engineer** with a deep fascination for how mach
 
 </div>
 
-
-
 ## 🤝 Let's Connect
 
-I'm always open to discussing autonomous driving, ADAS technologies, or potential collaborations. Feel free to reach out! [![LinkedIn](https://i.stack.imgur.com/gVE0j.png)](https://www.linkedin.com/in/moradsinger)
+I'm always open to discussing embedded software, AUTOSAR, ADAS or potential collaborations. Feel free to reach out! [![LinkedIn](https://i.stack.imgur.com/gVE0j.png)](https://www.linkedin.com/in/moradsinger)
